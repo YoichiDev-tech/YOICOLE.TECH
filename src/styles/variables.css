@@ -1,0 +1,74 @@
+:root {
+  /* Brand colours */
+  --yc-color-ink: #111820;
+  --yc-color-paper: #f5f6f2;
+  --yc-color-surface: #ffffff;
+  --yc-color-muted: #68727d;
+  --yc-color-line: #dce1dc;
+  --yc-color-accent: #b8e35a;
+  --yc-color-accent-ink: #17200d;
+  --yc-color-dark-surface: #19232d;
+
+  /* Feedback colours */
+  --yc-color-success: #247a52;
+  --yc-color-danger: #b33a3a;
+  --yc-color-warning: #946200;
+
+  /* Typography */
+  --yc-font-sans: Inter, ui-sans-serif, system-ui, sans-serif;
+  --yc-font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --yc-text-small: 0.875rem;
+  --yc-text-body: 1rem;
+  --yc-text-body-large: 1.125rem;
+
+  --yc-display-size: clamp(2.75rem, 7vw, 5.5rem);
+  --yc-h1-size: clamp(2.4rem, 5vw, 4.5rem);
+  --yc-h2-size: clamp(1.8rem, 3.5vw, 3rem);
+  --yc-h3-size: clamp(1.25rem, 2vw, 1.5rem);
+
+  /* Spacing */
+  --yc-space-1: 4px;
+  --yc-space-2: 8px;
+  --yc-space-3: 12px;
+  --yc-space-4: 16px;
+  --yc-space-6: 24px;
+  --yc-space-8: 32px;
+  --yc-space-12: 48px;
+  --yc-space-16: 64px;
+  --yc-space-20: 80px;
+  --yc-space-24: 96px;
+  --yc-space-30: 120px;
+
+  /* Layout */
+  --yc-container-width: 1200px;
+  --yc-reading-width: 740px;
+
+  --yc-gutter-mobile: 20px;
+  --yc-gutter-tablet: 32px;
+  --yc-gutter-desktop: 48px;
+
+  /* Shape */
+  --yc-radius-card: 12px;
+  --yc-radius-button: 6px;
+  --yc-border-width: 1px;
+
+  /* Motion */
+  --yc-transition-fast: 150ms ease;
+  --yc-transition-standard: 200ms ease;
+}
+
+:root[data-theme="dark"] {
+  /* Your supplied palette */
+  --yc-color-ink: #0A0E1A;
+  --yc-color-paper: #F3F4F1;
+  --yc-color-surface: #10182B;
+  --yc-color-dark-surface: #10182B;
+  --yc-color-muted: #8B93A7;
+  --yc-color-line: #1E2534;
+  --yc-color-accent: #B8E35A;
+  --yc-color-accent-ink: #17200D;
+
+  /* Readable text on dark surfaces */
+  --yc-color-text: #F3F4F1;
+}

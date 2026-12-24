@@ -2,6 +2,7 @@ import Container from "../common/Containers";
 import SectionHeading from "../common/SectionHeading";
 import Button from "../common/Button";
 import exampleProblems from "../../data/exampleProblems";
+import BookingDemo from "./BookingDemo";
 
 function WorkSection() {
   return (
@@ -12,6 +13,8 @@ function WorkSection() {
           title="Typical problems we help solve."
           description="These are common situations in small businesses, not client case studies. Real project results will be published here, with permission, once our founding partner pilots are complete."
         />
+
+        <BookingDemo />
 
         <div className="yc-examples-grid">
           {exampleProblems.map((example) => (

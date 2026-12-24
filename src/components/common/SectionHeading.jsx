@@ -19,7 +19,7 @@ function SectionHeading({
       {description && (
         <p
           className={`yc-section-description ${
-            light ? "text-light opacity-75" : ""
+            light ? "yc-section-description--light" : ""
           }`}
         >
           {description}

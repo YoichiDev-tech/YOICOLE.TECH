@@ -3,7 +3,7 @@ const faqData = [
     category: "Projects",
     question: "What kinds of projects do you take on?",
     answer:
-      "Work can include business websites, landing pages, web applications, custom software and improvements to existing systems. The right fit depends on the problem, requirements and delivery scope.",
+      "We focus on one problem: bookings and orders that get lost in calls, DMs and WhatsApp. We set up booking and order tools, and the website that leads customers to them. Other small tools or integrations can be discussed and scoped separately.",
   },
   {
     category: "Projects",

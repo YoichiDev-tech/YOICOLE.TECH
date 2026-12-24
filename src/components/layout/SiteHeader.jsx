@@ -4,7 +4,7 @@ import Button from "../common/Button";
 
 const navigation = [
   { label: "Services", href: "/#services" },
-  { label: "Work", href: "/#work" },
+  { label: "Examples", href: "/#examples" },
   { label: "Process", href: "/#process" },
   { label: "About", href: "/#about" },
 ];

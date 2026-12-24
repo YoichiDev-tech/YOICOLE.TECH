@@ -7,10 +7,10 @@ function HeroSection() {
     <section className="yc-hero" id="home">
       <Container>
         {/* HERO CONTENT */}
-        <div className="row">
-          <div className="col-lg-8">
+        <div className="yc-hero-content">
+          <div>
             <span className="yc-eyebrow">
-              Independent software development
+              Software for small businesses · Nigeria &amp; UK
             </span>
 
             <h1 className="yc-hero-title">
@@ -19,9 +19,9 @@ function HeroSection() {
             </h1>
 
             <p className="yc-hero-description">
-              We build, improve and connect software solutions
-              that help businesses solve practical problems,
-              streamline processes and move forward.
+              Bookings and orders that arrive through calls, DMs and WhatsApp
+              get lost or go unpaid. We set up simple booking and order tools,
+              and the website that leads customers to them.
             </p>
 
             <div className="yc-hero-actions">
@@ -37,8 +37,8 @@ function HeroSection() {
         </div>
 
         {/* APPROACH PANEL */}
-        <div className="row">
-          <div className="col-12">
+        <div>
+          <div>
             <div className="yc-hero-panel-wrap">
               <div className="yc-hero-panel">
                 <div className="yc-panel-top">
@@ -64,12 +64,12 @@ function HeroSection() {
 
                   <div className="yc-panel-line">
                     <span>03</span>
-                    <strong>Develop</strong>
+                    <strong>Build</strong>
                   </div>
 
                   <div className="yc-panel-line">
                     <span>04</span>
-                    <strong>Improve</strong>
+                    <strong>Review</strong>
                   </div>
                 </div>
 

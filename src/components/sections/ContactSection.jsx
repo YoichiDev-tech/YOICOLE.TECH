@@ -19,7 +19,7 @@ function ContactSection() {
             We can start by understanding the requirement.
           </p>
 
-          <Button href="mailto:hello@yoicole.tech" variant="light">
+          <Button href="/contact" variant="light">
             Discuss a project <span aria-hidden="true">↗</span>
           </Button>
 

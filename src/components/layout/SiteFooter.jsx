@@ -11,7 +11,7 @@ function SiteFooter() {
             </a>
 
             <p>
-              Independent software development.
+              Software for small businesses in Nigeria and the UK.
               <br />
               Practical solutions for real business problems.
             </p>
@@ -20,7 +20,8 @@ function SiteFooter() {
           <div className="yc-footer-links">
             <span className="yc-footer-label">Explore</span>
             <a href="/#services">Services</a>
-            <a href="/#work">Work</a>
+            <a href="/#examples">Examples</a>
+            <a href="/#founding-partners">Founding Partners</a>
             <a href="/#process">Process</a>
             <a href="/contact">Contact</a>
             <a href="/pricing">Pricing</a>

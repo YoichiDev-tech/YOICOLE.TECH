@@ -6,6 +6,7 @@ import TermsOfUse from "./Pages/TermsOfUse";
 import Privacy from "./Pages/Privacy";
 import RegulationInformation from "./Pages/RegulationInformation";
 import Contact from "./Pages/Contact";
+import NotFound from "./Pages/NotFound";
 
 function App() {
   const pages = {
@@ -18,7 +19,7 @@ function App() {
     "/regulation-information": RegulationInformation,
     "/contact": Contact,
   };
-  const Page = pages[window.location.pathname.replace(/\/$/, "") || "/"] ?? Home;
+  const Page = pages[window.location.pathname.replace(/\/$/, "") || "/"] ?? NotFound;
 
   return <Page />;
 }

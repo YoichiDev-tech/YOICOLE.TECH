@@ -7,6 +7,7 @@ import WorkSection from "../components/sections/WorkSection";
 import ProcessSection from "../components/sections/ProcessSection";
 import AboutSection from "../components/sections/AboutSection";
 import ContactSection from "../components/sections/ContactSection";
+import FoundingPartnersSection from "../components/sections/FoundingPartnersSection";
 
 function Home() {
   return (
@@ -18,6 +19,7 @@ function Home() {
         <ServicesSection />
         <WorkSection />
         <ProcessSection />
+        <FoundingPartnersSection />
         <AboutSection />
         <ContactSection />
       </main>

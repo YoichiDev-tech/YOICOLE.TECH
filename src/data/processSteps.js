@@ -3,25 +3,25 @@ const processSteps = [
     number: "01",
     title: "Understand",
     description:
-      "We start by understanding the business, the existing process and the problem that needs to be addressed.",
+      "We start with a conversation about your business, how things work today and what is getting in the way.",
   },
   {
     number: "02",
     title: "Define",
     description:
-      "We establish the requirements, constraints, priorities and a realistic project scope.",
+      "We agree in writing what will be built, what it will cost, how long it will take and what is not included.",
   },
   {
     number: "03",
     title: "Build",
     description:
-      "The agreed solution is developed in manageable stages, with progress and decisions kept visible.",
+      "The solution is built in small stages, and you see progress along the way instead of waiting until the end.",
   },
   {
     number: "04",
     title: "Review",
     description:
-      "We test the result, review it against the requirements and agree on any necessary next steps.",
+      "We test it with you against what was agreed, hand it over and agree any next steps or support.",
   },
 ];
 

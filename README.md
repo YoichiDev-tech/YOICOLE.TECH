@@ -17,7 +17,7 @@ Vite prints the local address in the terminal.
 
 ## Pages
 
-- `/` — home, services, work approach, process, about and contact sections
+- `/` — home: services, example problems, process, Founding Partners, about and contact sections
 - `/contact` — project enquiries by email
 - `/pricing` — how project estimates are scoped
 - `/faq` — answers about projects and delivery
@@ -25,6 +25,7 @@ Vite prints the local address in the terminal.
 - `/terms-of-use` — website terms
 - `/privacy` — information about the theme preference and email enquiries
 - `/regulation-information` — service and contact information
+- any other path — a "page not found" page
 
 The pages are selected by pathname in `src/App.jsx`. `vercel.json` sends page requests to the app so direct visits and refreshes work on Vercel.
 
@@ -41,13 +42,19 @@ src/
   styles/        Global styles and design tokens
 ```
 
-Most page content is kept in its page component. FAQ and pricing content are stored in `src/data/faqData.js` and `src/data/pricingData.js`.
+Most page content is kept in its page component. Services, example problems, process steps, FAQ and pricing content are stored in `src/data/`.
+
+## Contact details and founder info
+
+`src/data/siteConfig.js` holds the contact email, the WhatsApp number and the founder details shown in the About section. Empty values are hidden, so fill in `whatsappNumber` and `founder.name` (plus an optional bio and photo) when you are ready to show them.
+
+The number of Founding Partner spots is set by `SPOTS_REMAINING` in `src/components/sections/FoundingPartnersSection.jsx`.
 
 ## Theme and contact
 
 The theme control in the header switches between light and dark themes. The selected theme is saved in browser local storage under `yc-theme`.
 
-Contact links open the visitor’s email application and address `hello@yoicole.tech`. The site does not currently use a contact form or backend.
+Contact links open the visitor’s email application and address `hello@yoicole.tech`, or WhatsApp once a number is configured. The site does not currently use a contact form or backend.
 
 ## Useful commands
 

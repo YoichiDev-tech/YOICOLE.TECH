@@ -192,12 +192,12 @@ select:focus-visible {
 }
 
 .yc-button--light {
-  background: var(--yc-color-surface);
-  color: var(--yc-color-ink);
+  background: var(--yc-color-accent);
+  color: var(--yc-color-accent-ink);
 }
 
 .yc-button--light:hover {
-  background: var(--yc-color-accent);
+  background: #ffffff;
   color: var(--yc-color-accent-ink);
 }
 

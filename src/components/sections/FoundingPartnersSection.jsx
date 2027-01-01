@@ -27,15 +27,23 @@ function FoundingPartnersSection() {
             </span>
             <h2>Founding Partners: a free pilot project</h2>
             <p className="founding-partners__text">
-              We’re offering a free, small-scope pilot for a few small
-              businesses in Nigeria or the UK: a piece of software aimed at
-              one real problem in your business. In return, we ask for
-              honest feedback during and after the pilot.
+              We are inviting applications from Singapore-based SMBs and solo
+              operators for one of three free, tightly scoped pilot projects.
+              Each pilot tackles one real operational problem. Selected
+              participants provide short written feedback at agreed
+              checkpoints during and after the work.
             </p>
             <p className="founding-partners__note">
-              The pilot’s scope is agreed in writing before work starts.
-              Featuring your logo or a testimonial is optional and only
-              happens with your separate permission.
+              We agree the scope in writing before development starts. A free
+              pilot covers only that scope; it is not an unlimited development
+              commitment. Applying does not guarantee acceptance. The pilots
+              are an opportunity to establish Singapore-relevant proof of
+              work. Any case study or use of your name, logo or testimonial is
+              optional and requires separate permission.
+            </p>
+            <p className="founding-partners__note">
+              Need a review before deciding what to build? See the separate{" "}
+              <a href="/pricing#discovery">paid, low-cost discovery review</a>.
             </p>
           </div>
 

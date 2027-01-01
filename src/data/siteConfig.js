@@ -4,7 +4,6 @@ const siteConfig = {
   email: "hello@yoicole.tech",
 
   // WhatsApp number in international format, digits only, no "+" or spaces.
-  // Example formats: "234XXXXXXXXXX" (Nigeria) or "44XXXXXXXXXX" (UK).
   // Leave empty to hide every WhatsApp button.
   whatsappNumber: "",
 
@@ -32,11 +31,15 @@ export function whatsappLink(message = "") {
 }
 
 export const foundingPartnerEmailBody = [
+  "Singapore business location:",
   "Business name:",
-  "Country (Nigeria / UK):",
+  "Industry:",
+  "Team size (or solo operator):",
   "What your business does:",
-  "The problem you would like to solve:",
-  "How you handle it today:",
+  "The operational problem you want to solve:",
+  "How you handle it today and which tools are involved:",
+  "What a useful outcome would look like:",
+  "Can you provide short written feedback at agreed checkpoints during and after the pilot?",
   "",
 ].join("\n");
 

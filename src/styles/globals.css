@@ -472,7 +472,7 @@ select:focus-visible {
 
 .yc-services-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
   gap: 24px;
   margin-top: 48px;
 }
@@ -1256,6 +1256,10 @@ select:focus-visible {
   gap: 24px;
 }
 
+.yc-info-columns + .yc-discovery-card {
+  margin-top: 24px;
+}
+
 .yc-faq-list {
   border-top: 1px solid var(--yc-color-line);
 }
@@ -1416,6 +1420,17 @@ select:focus-visible {
   font-size: var(--yc-text-small);
 }
 
+.founding-partners__note a {
+  color: var(--yc-color-ink);
+  text-decoration: underline;
+  text-decoration-color: var(--yc-color-accent);
+  text-underline-offset: 3px;
+}
+
+:root[data-theme="dark"] .founding-partners__note a {
+  color: var(--yc-color-text);
+}
+
 .founding-partners__actions {
   display: flex;
   flex: 0 0 auto;
@@ -1476,7 +1491,7 @@ select:focus-visible {
   color: var(--yc-color-text);
 }
 
-/* BOOKING DEMO */
+/* SERVICE REQUEST DEMO */
 
 .yc-sr-only {
   position: absolute;
@@ -1522,16 +1537,16 @@ select:focus-visible {
   text-transform: uppercase;
 }
 
-/* Messages */
+/* Request activity */
 
-.yc-demo-messages {
+.yc-demo-activity {
   display: flex;
   flex-direction: column;
   gap: 10px;
 }
 
 .yc-demo-bubble {
-  max-width: 88%;
+  max-width: 100%;
   padding: 10px 13px;
   border-radius: 12px;
   font-size: 0.85rem;
@@ -1555,10 +1570,31 @@ select:focus-visible {
 }
 
 .yc-demo-bubble--out {
+  max-width: 92%;
   align-self: flex-end;
   border-bottom-right-radius: 4px;
   background: rgba(184, 227, 90, 0.16);
   color: #e9f6cf;
+}
+
+.yc-demo-request-customer,
+.yc-demo-request-description {
+  margin: 0;
+}
+
+.yc-demo-request-customer {
+  color: #b4bdc5;
+}
+
+.yc-demo-request-type {
+  display: block;
+  margin: 8px 0 4px;
+  color: #f5f6f2;
+  font-weight: 600;
+}
+
+.yc-demo-request-description {
+  color: #d3dae0;
 }
 
 .yc-demo-source {
@@ -1599,15 +1635,17 @@ select:focus-visible {
   white-space: nowrap;
 }
 
-.yc-demo-bookings {
+.yc-demo-jobs {
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
-.yc-demo-booking {
+.yc-demo-job {
   display: grid;
-  grid-template-columns: 48px minmax(0, 1fr) auto;
+  max-height: 128px;
+  overflow: hidden;
+  grid-template-columns: 62px minmax(0, 1fr) auto;
   align-items: center;
   gap: 12px;
   padding: 11px 8px;
@@ -1617,38 +1655,53 @@ select:focus-visible {
   opacity: 0;
   transform: translateX(-10px);
   transition:
+    max-height 400ms ease,
+    padding 400ms ease,
+    border-color 400ms ease,
     opacity 400ms ease,
     transform 400ms ease,
     background 400ms ease;
 }
 
-.yc-demo-booking.is-visible {
+.yc-demo-job:not(.is-visible) {
+  max-height: 0;
+  padding-block: 0;
+  border-top-width: 0;
+}
+
+.yc-demo-job.is-visible {
+  max-height: 128px;
   opacity: 1;
   transform: none;
 }
 
-.yc-demo-booking.is-highlighted {
+.yc-demo-job.is-highlighted {
   background: rgba(184, 227, 90, 0.08);
 }
 
-.yc-demo-time {
+.yc-demo-ref {
   color: #8f9aa5;
   font-family: var(--yc-font-mono);
   font-size: 0.75rem;
 }
 
-.yc-demo-client {
+.yc-demo-job-details {
+  display: flex;
+  flex-direction: column;
   min-width: 0;
   overflow: hidden;
   color: #b4bdc5;
   text-overflow: ellipsis;
-  white-space: nowrap;
 }
 
-.yc-demo-client strong {
-  margin-right: 6px;
+.yc-demo-job-details strong {
   color: #f5f6f2;
   font-weight: 600;
+}
+
+.yc-demo-job-details span {
+  color: #8f9aa5;
+  font-size: 0.75rem;
 }
 
 .yc-demo-status {
@@ -1666,21 +1719,25 @@ select:focus-visible {
     color 300ms ease;
 }
 
-.yc-demo-status--new-request {
+.yc-demo-status--logged {
   border-color: #c9a227;
   color: #f0d77a;
 }
 
-.yc-demo-status--confirmed,
-.yc-demo-status--deposit-paid,
-.yc-demo-status--reminder-sent {
-  border-color: var(--yc-color-accent);
-  color: var(--yc-color-accent);
+.yc-demo-status--assigned {
+  border-color: #7aa8d8;
+  color: #a9d2ff;
 }
 
-.yc-demo-status--deposit-paid,
-.yc-demo-status--reminder-sent {
+.yc-demo-status--in-progress {
+  border-color: #d9aa55;
+  color: #f0d08c;
+}
+
+.yc-demo-status--completed {
+  border-color: var(--yc-color-accent);
   background: rgba(184, 227, 90, 0.12);
+  color: var(--yc-color-accent);
 }
 
 /* Steps */
@@ -1733,8 +1790,14 @@ select:focus-visible {
 }
 
 @media (max-width: 575.98px) {
-  .yc-demo-booking {
-    grid-template-columns: 42px minmax(0, 1fr);
+  .yc-demo-dashboard-top {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .yc-demo-job {
+    grid-template-columns: 58px minmax(0, 1fr);
   }
 
   .yc-demo-status {
@@ -1743,10 +1806,103 @@ select:focus-visible {
   }
 }
 
+.yc-demo--reduced-motion .yc-demo-bubble,
+.yc-demo--reduced-motion .yc-demo-job,
+.yc-demo--reduced-motion .yc-demo-status,
+.yc-demo--reduced-motion .yc-demo-steps li {
+  opacity: 1;
+  transform: none;
+  transition: none;
+}
+
+.yc-demo--reduced-motion .yc-demo-job {
+  max-height: 128px;
+  padding-block: 11px;
+  border-top-width: 1px;
+}
+
 :root[data-theme="dark"] .yc-demo-panel {
   border-color: var(--yc-color-line);
 }
 
 :root[data-theme="dark"] .yc-demo-steps li.is-current {
   color: var(--yc-color-text);
+}
+
+/* Card hover and keyboard-focus feedback */
+.yc-card,
+.yc-service-card,
+.yc-work-summary,
+.yc-example-card,
+.yc-info-card,
+.yc-hero-panel,
+.yc-demo-panel,
+.founding-partners__content {
+  transition:
+    border-color var(--yc-transition-standard),
+    box-shadow var(--yc-transition-standard),
+    transform var(--yc-transition-standard);
+}
+
+.yc-card:hover,
+.yc-service-card:hover,
+.yc-work-summary:hover,
+.yc-example-card:hover,
+.yc-info-card:hover,
+.yc-hero-panel:hover,
+.yc-demo-panel:hover,
+.founding-partners__content:hover,
+.yc-card:focus-within,
+.yc-service-card:focus-within,
+.yc-work-summary:focus-within,
+.yc-example-card:focus-within,
+.yc-info-card:focus-within,
+.yc-hero-panel:focus-within,
+.yc-demo-panel:focus-within,
+.founding-partners__content:focus-within {
+  transform: translateY(-3px);
+  border-color: var(--yc-color-accent);
+  box-shadow: 0 12px 30px rgba(17, 24, 32, 0.1);
+}
+
+.founding-partners__content:hover,
+.founding-partners__content:focus-within {
+  border-left-color: var(--yc-color-accent);
+}
+
+.yc-faq-item:hover,
+.yc-faq-item:focus-within {
+  border-bottom-color: var(--yc-color-accent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .yc-card,
+  .yc-service-card,
+  .yc-work-summary,
+  .yc-example-card,
+  .yc-info-card,
+  .yc-hero-panel,
+  .yc-demo-panel,
+  .founding-partners__content {
+    transition: none;
+  }
+
+  .yc-card:hover,
+  .yc-service-card:hover,
+  .yc-work-summary:hover,
+  .yc-example-card:hover,
+  .yc-info-card:hover,
+  .yc-hero-panel:hover,
+  .yc-demo-panel:hover,
+  .founding-partners__content:hover,
+  .yc-card:focus-within,
+  .yc-service-card:focus-within,
+  .yc-work-summary:focus-within,
+  .yc-example-card:focus-within,
+  .yc-info-card:focus-within,
+  .yc-hero-panel:focus-within,
+  .yc-demo-panel:focus-within,
+  .founding-partners__content:focus-within {
+    transform: none;
+  }
 }

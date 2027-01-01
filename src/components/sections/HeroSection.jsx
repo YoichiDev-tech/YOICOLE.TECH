@@ -9,9 +9,7 @@ function HeroSection() {
         {/* HERO CONTENT */}
         <div className="yc-hero-content">
           <div>
-            <span className="yc-eyebrow">
-              Software for small businesses · Nigeria &amp; UK
-            </span>
+            <span className="yc-eyebrow">Remote software studio · Singapore first</span>
 
             <h1 className="yc-hero-title">
               Software built around
@@ -19,14 +17,15 @@ function HeroSection() {
             </h1>
 
             <p className="yc-hero-description">
-              Bookings and orders that arrive through calls, DMs and WhatsApp
-              get lost or go unpaid. We set up simple booking and order tools,
-              and the website that leads customers to them.
+              Need a developer but not a full-time hire? We work remotely with
+              Singapore-based SMBs and solo operators to improve manual workflows,
+              connect existing tools and build maintainable full-stack
+              solutions around real business problems.
             </p>
 
             <div className="yc-hero-actions">
               <Button href="/contact">
-                Discuss a project <span aria-hidden="true">↗</span>
+                Discuss a project <span aria-hidden="true">&#8599;</span>
               </Button>
 
               <Button href="#services" variant="secondary">
@@ -87,7 +86,7 @@ function HeroSection() {
           <span>SOFTWARE WITH A PURPOSE</span>
 
           <a href="#services">
-            Explore what we do <span aria-hidden="true">↓</span>
+            Explore what we do <span aria-hidden="true">&#8595;</span>
           </a>
         </div>
       </Container>

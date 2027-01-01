@@ -5,7 +5,7 @@ function Developers() {
     <InfoPage
       eyebrow="COLLABORATION"
       title="Working with developers"
-      intro="A practical, transparent approach to collaborating with in-house teams and independent specialists."
+      intro="A practical, transparent approach to collaborating with Singapore-based businesses, their in-house teams and technical specialists."
     >
       <div className="yc-info-card">
         <h2>Technical collaboration</h2>

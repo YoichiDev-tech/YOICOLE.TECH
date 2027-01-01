@@ -2,50 +2,29 @@
 
 ## Pricing approach
 
-YOICOLE.TECH prices work according to the problem, scope, complexity, integration requirements, risk and expected delivery effort. A page count alone is not enough to price a project accurately.
+Project pricing depends on the business outcome, workflows, complexity, integrations, access, risks and delivery responsibilities. A page count or feature list alone is not enough to price work accurately.
 
-The studio should avoid publishing a long menu of arbitrary packages. The first public version can explain how estimates work and invite a scoped enquiry.
+No fixed public package price is listed. Each implementation proposal defines its scope, assumptions, exclusions, estimate validity, payment milestones, review rounds and treatment of scope changes. Hosting, subscriptions, payment processing and other third-party charges are shown separately where applicable.
 
-## Quote structure
+## Discovery and technical review
 
-A proposal should separate, where applicable:
+Businesses that need to clarify a problem or technical approach can start with a separately scoped, paid, low-cost discovery review. It can cover the current process, users, systems, constraints, requirements, risks and workable options. The outcome is written recommendations, a likely next scope and an implementation estimate where enough information is available.
 
-1. Discovery or technical assessment.
-2. Design and implementation.
-3. Integrations or custom functionality.
-4. Content entry or migration.
-5. Testing and launch.
-6. Ongoing maintenance or support.
-7. Third-party subscriptions, hosting or usage charges.
+Agree the review fee and deliverables in writing before work starts. A discovery review does not commit either side to an implementation project.
 
-Third-party costs should be identified separately and should not be presented as development fees.
+## Project estimates
 
-## Landing-page estimates
+Consider:
 
-For a landing page, establish:
+- Intended operational outcome and users.
+- Workflows, permissions, screens and edge cases.
+- Current platforms, tools, available APIs and access.
+- Data handling, migration and integration requirements.
+- Client-provided content, assets and decisions.
+- Testing, deployment, handover and any separately agreed support.
 
-- Whether the page is a one-off or a reusable template.
-- Number of unique layouts and content variations.
-- Whether copy, images and brand assets are supplied.
-- Required interactions, forms, tracking and product links.
-- Existing CMS, theme, builder and plugin constraints.
-- Responsive requirements and browser support.
-- Who will maintain the page after handover.
+A proposal should state deliverables, exclusions, dependencies, client responsibilities, timing assumptions, payment terms and applicable recurring or third-party costs.
 
-A price per page may be appropriate only after confirming whether each page is genuinely similar and whether the existing WordPress setup supports the proposed implementation.
+## Founding Partner pilots
 
-## Commercial rules
-
-- Give a written estimate with a defined scope and validity period.
-- State the number of included review rounds.
-- Charge separately for material scope changes.
-- Define payment milestones before work begins.
-- Do not promise unlimited revisions or indefinite support.
-- Do not quote integration work before checking the relevant system.
-- Do not underprice work by ignoring testing, communication, deployment and handover.
-
-## First-client pricing
-
-The first engagement may be priced competitively to establish a credible working relationship, but it must still have a clear scope and payment terms. Any discounted rate should be explicit and limited to the agreed project; it should not silently establish the permanent price for future work.
-
-No public price should be published until the studio has reviewed its delivery costs, available proof of work and the type of projects it is prepared to accept.
+The Founding Partner programme is limited to three selected Singapore-based SMBs and solo operators. Each accepted pilot addresses one problem within a small, written scope at no charge. Broader requests or follow-on work are scoped and priced separately. Short written feedback at agreed checkpoints is part of the pilot; a public case study or use of the participant's name, logo or testimonial is optional and requires separate permission.

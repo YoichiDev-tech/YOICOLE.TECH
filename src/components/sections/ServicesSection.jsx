@@ -1,4 +1,4 @@
-import services, { alsoAvailable } from "../../data/services";
+import services from "../../data/services";
 
 function ServicesSection() {
   return (
@@ -10,14 +10,13 @@ function ServicesSection() {
         <div className="yc-services-heading">
           <span className="yc-eyebrow">WHAT WE DO</span>
 
-          <h2 className="yc-section-title">
-            One problem, solved properly.
-          </h2>
+          <h2 className="yc-section-title">Practical software for real operational problems.</h2>
 
           <p className="yc-section-description">
-            Customer requests that arrive by phone, DM or WhatsApp get lost,
-            forgotten or never paid for. We fix that, and give customers a
-            clear way to reach you.
+            Remote software development for Singapore-based SMBs and solo
+            operators:
+            improve manual workflows, make existing tools work together and
+            build the internal software your work actually needs.
           </p>
         </div>
 
@@ -44,8 +43,6 @@ function ServicesSection() {
             </article>
           ))}
         </div>
-
-        <p className="yc-services-also">{alsoAvailable}</p>
       </div>
     </section>
   );

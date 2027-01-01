@@ -11,7 +11,7 @@ function SiteFooter() {
             </a>
 
             <p>
-              Software for small businesses in Nigeria and the UK.
+              Remote software studio focused on Singapore-based SMBs and solo operators.
               <br />
               Practical solutions for real business problems.
             </p>
@@ -32,14 +32,14 @@ function SiteFooter() {
           <div className="yc-footer-links">
             <span className="yc-footer-label">Information</span>
             <a href="/terms-of-use">Terms of use</a>
-            <a href="/privacy">Privacy</a>
-            <a href="/regulation-information">Regulation information</a>
+            <a href="/privacy">Privacy and cookies</a>
+            <a href="/regulation-information">Business information</a>
           </div>
         </div>
 
         <div className="yc-footer-bottom">
           <span>
-            © {new Date().getFullYear()} YOICOLE.TECH
+            &#169; {new Date().getFullYear()} YOICOLE.TECH
           </span>
 
           <span>Independent software development studio</span>

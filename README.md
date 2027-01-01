@@ -1,12 +1,10 @@
-﻿# YOICOLE.TECH
+# YOICOLE.TECH
 
-Independent software development for practical business problems.
+Independent remote software studio focused on practical business problems in Singapore.
 
-This repository contains the YOICOLE.TECH website. It introduces the studio, its services and working approach, and gives visitors a direct way to start a project conversation.
+YOICOLE.TECH works with Singapore-based SMBs and solo operators to build full-stack tools, improve workflows and connect existing systems. Start with the way the work happens today, then agree a written scope for a maintainable solution.
 
 ## Run locally
-
-Install the dependencies and start the Vite development server:
 
 ```bash
 npm install
@@ -17,56 +15,46 @@ Vite prints the local address in the terminal.
 
 ## Pages
 
-- `/` — home: services, example problems, process, Founding Partners, about and contact sections
-- `/contact` — project enquiries by email
-- `/pricing` — how project estimates are scoped
-- `/faq` — answers about projects and delivery
+- `/` — home, services, illustrative examples, process and Founding Partners
+- `/contact` — project enquiries and pilot applications
+- `/pricing` — project estimates and discovery review
+- `/faq` — common project and delivery questions
 - `/developers` — technical collaboration information
-- `/terms-of-use` — website terms
-- `/privacy` — information about the theme preference and email enquiries
-- `/regulation-information` — service and contact information
-- any other path — a "page not found" page
+- `/terms-of-use`, `/privacy`, `/regulation-information` — terms, privacy and cookie information, and business and service information
 
 The pages are selected by pathname in `src/App.jsx`. `vercel.json` sends page requests to the app so direct visits and refreshes work on Vercel.
 
-## Project structure
+## Services
 
-```text
-src/
-  components/
-    common/      Shared layout and UI components
-    layout/      Site header and footer
-    sections/    Home page sections
-  data/          Service, process, FAQ and pricing content
-  Pages/         Page-level components
-  styles/        Global styles and design tokens
-```
+Services appear in priority order in `src/data/services.js`:
 
-Most page content is kept in its page component. Services, example problems, process steps, FAQ and pricing content are stored in `src/data/`.
+1. Custom internal tools and web applications.
+2. Workflow improvement and lightweight automation.
+3. Existing platform and website enhancements.
+4. Integrations.
+5. Discovery and technical review.
 
-## Contact details and founder info
+FAQ and pricing content are stored in `src/data/faqData.js` and `src/data/pricingData.js`. Illustrative operational situations and the service request demo are kept separate from client case studies.
 
-`src/data/siteConfig.js` holds the contact email, the WhatsApp number and the founder details shown in the About section. Empty values are hidden, so fill in `whatsappNumber` and `founder.name` (plus an optional bio and photo) when you are ready to show them.
+## Founding Partners
 
-The number of Founding Partner spots is set by `SPOTS_REMAINING` in `src/components/sections/FoundingPartnersSection.jsx`.
+The programme has three places for Singapore-based SMBs and solo operators. Each accepted participant receives a free pilot for one problem within a written, limited scope and provides short written feedback at agreed checkpoints. Applying does not guarantee acceptance. Any public case study or use of a participant's name, logo or testimonial requires separate permission.
 
-## Theme and contact
+## Contact and theme
 
-The theme control in the header switches between light and dark themes. The selected theme is saved in browser local storage under `yc-theme`.
+Contact actions open email and, once configured, WhatsApp. The site does not use a contact form or backend. Contact details and optional founder information are held in `src/data/siteConfig.js`.
 
-Contact links open the visitor’s email application and address `hello@yoicole.tech`, or WhatsApp once a number is configured. The site does not currently use a contact form or backend.
+The header theme control saves the selected theme in browser local storage under `yc-theme`.
 
-## Useful commands
+## Commands
 
 ```bash
-npm run dev      # start the local development server
-npm run build    # create a production build in dist/
-npm run preview  # preview the production build locally
+npm run dev      # start the development server
+npm run build    # build the production site in dist/
+npm run preview  # preview the production build
 npm run lint     # run ESLint
 ```
 
 ## Deployment
 
 The project is configured for Vercel. Use `npm run build` as the build command and `dist` as the output directory.
-
-Before publishing the legal information pages, add the operator’s legal identity and any applicable business registration details. Those details are not present in this repository and should not be guessed.

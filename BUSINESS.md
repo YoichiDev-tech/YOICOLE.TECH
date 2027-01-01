@@ -1,42 +1,40 @@
 # YOICOLE.TECH
 
-## Independent Software Development Studio
+## Independent remote software studio
 
-YOICOLE.TECH is an independent software development brand focused on building, 
-improving and connecting software solutions for businesses.
+YOICOLE.TECH builds practical full-stack software around business and operational problems for the Singapore market.
 
-The objective is to go beyond conventional website development by understanding 
-real operational problems and developing practical digital solutions around them.
+## Positioning
 
-### What we focus on
+The studio serves Singapore-based SMBs (typically around 10 to 150 people) and solo operators. These businesses need practical software without having to hire and retain a full-time development team for every project. Hiring pressure differs by business; do not claim that every business has difficulty finding local developers.
 
-- **Custom software:** Developing applications and tools around specific business requirements.
-- **Workflow improvement:** Reducing repetitive tasks and improving existing business processes.
-- **Software enhancement:** Extending the functionality of existing websites, platforms and applications.
-- **Integrations:** Connecting systems and improving how information moves between them.
-- **SaaS products:** Exploring and developing reusable software products based on validated problems and market demand.
+Work is remote, direct and scoped in writing. Solutions should be maintainable and proportionate to the problem. Start with the process and desired outcome, then choose a practical technical approach.
 
-### Our approach
+Relevant business contexts include logistics, professional services, F&B and retail, education and training, construction and trades, clinics, and light manufacturing. These are target contexts, not claims of client experience.
 
-Every project should begin with understanding the problem, not immediately choosing a technology.
+## Service priorities
 
-We aim to establish what needs to improve, identify the simplest appropriate solution, 
-define its scope and build around actual requirements.
+See `SERVICES.md` for the public order and scope:
 
-### Business direction
+1. Custom internal tools and web applications.
+2. Workflow improvement and lightweight automation.
+3. Existing platform and website enhancements.
+4. Integrations.
+5. Discovery and technical review.
 
-YOICOLE.TECH follows a service-first approach.
+Marketing websites and visual redesigns are supporting work only when they help solve an operational or customer journey problem. Do not position the studio as an enterprise integrator or claim production AI expertise without evidence.
 
-Client projects provide opportunities to develop practical experience, 
-understand recurring business problems and identify opportunities for independent software products.
+## Founding Partners
 
-The longer-term objective is to develop a portfolio of useful, maintainable SaaS and mini-SaaS products.
+The programme is for Singapore-based SMBs and solo operators and has a limit of three selected participants. Each receives a free, tightly scoped pilot for one agreed business problem. Scope is agreed in writing before development; the pilot does not include unlimited work. Participants provide short written feedback at agreed checkpoints. A name, logo, testimonial or case study may be published only when the participant separately agrees.
 
-### Principles
+Applications are reviewed for fit and feasibility. Applying does not guarantee acceptance. A paid, low-cost discovery or technical review is a separate entry service for businesses that need to clarify the problem or approach before implementation.
 
-- Solve real problems rather than build software without a purpose.
-- Prioritise functionality, usability and maintainability.
-- Be transparent about capabilities and project limitations.
-- Choose technologies based on requirements.
-- Avoid unnecessary complexity.
-- Develop solutions that can evolve with the businesses using them.
+## Principles
+
+- Solve a defined operational problem.
+- Prefer the smallest maintainable solution that meets the agreed need.
+- Keep scope, price, responsibilities and milestones clear in writing.
+- Be direct about uncertainty, dependencies and delivery limits.
+- Do not publish client details, logos or testimonials without permission.
+- Do not claim experience or capability that has not been established.

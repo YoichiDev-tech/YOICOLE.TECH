@@ -2,16 +2,14 @@
 
 ## Release 1 — Credible business platform
 
+Current implementation already includes the React/Vite site, page content, responsive navigation, theme control, metadata, fictional workflow demonstration and Vercel route fallback. The remaining release work is confirmation, owner review and launch verification; roadmap items below are not all future implementation tasks.
+
 1. Confirm final brand content and contact details.
-2. Create the React + Vite project.
-3. Add Bootstrap and global UI tokens.
-4. Implement responsive navigation and page shell.
-5. Build Home, Services, Work, Process, Pricing, About and Contact content.
-6. Add genuine portfolio items only.
-7. Implement and test the contact route.
-8. Add metadata, favicon and social preview.
-9. Test mobile, tablet and desktop layouts.
-10. Deploy to Vercel and verify the production domain.
+2. Confirm geographic positioning and reconcile public copy.
+3. Review the existing custom CSS tokens and responsive layouts.
+4. Add verified portfolio material only; clearly label the existing fictional demo.
+5. Choose any future enquiry handling after requirements, ownership and data handling are agreed.
+6. Owner verifies mobile, tablet and desktop layouts, theme behaviour, routes and production domain before launch.
 
 ## Release 2 — Improve based on use
 

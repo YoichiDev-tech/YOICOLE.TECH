@@ -2,9 +2,9 @@
 
 ## Objective
 
-Launch a clear, credible Singapore-first website for YOICOLE.TECH as an independent remote software studio. Explain practical services for SMBs and solo operators, show illustrative operational problems without presenting them as client work, and make it easy to start an enquiry.
+Launch a clear, credible website for YOICOLE.TECH as an independent remote software studio. Explain practical services for SMBs and solo operators, show illustrative operational problems without presenting them as client work, and make it easy to start an enquiry. The primary market is awaiting owner confirmation; current public copy is Singapore-focused and must be reconciled after that decision.
 
-The first release is a Singapore-focused business platform, not a client portal or SaaS product.
+The first release is a business platform, not a client portal or SaaS product. Geographic positioning must be confirmed before launch.
 
 ## Included
 
@@ -29,7 +29,7 @@ The first release is a Singapore-focused business platform, not a client portal 
 
 ## Acceptance criteria
 
-- Visitors can understand the studio's Singapore-first positioning and service priorities.
+- Visitors can understand the confirmed target market and service priorities. (Target market confirmation is outstanding.)
 - Service descriptions focus on business and operational outcomes.
 - Illustrative examples are clearly distinguished from client results.
 - Pricing explains written scope, estimate factors and the discovery option.

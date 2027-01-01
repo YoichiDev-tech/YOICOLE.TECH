@@ -1,26 +1,39 @@
-// Typical situations, clearly labelled on the page as examples, not client
-// case studies. Replace with real, permission-approved projects over time.
+// Illustrative operational situations, not client case studies or outcomes.
 const exampleProblems = [
   {
-    label: "SALONS, CLINICS & STUDIOS",
+    label: "LOGISTICS AND FIELD OPERATIONS",
     before:
-      "Bookings arrive by phone, Instagram DMs and WhatsApp, and some get missed or double-booked.",
+      "Job updates sit across calls, chat threads and spreadsheets, so staff spend time asking for the latest status.",
     after:
-      "An online booking page with confirmations, so customers book themselves and you see the day at a glance.",
+      "A shared operations tracker makes assignments, statuses and blockers visible in one place.",
   },
   {
-    label: "SHOPS & FOOD BUSINESSES",
+    label: "PROFESSIONAL SERVICES",
     before:
-      "Orders are tracked across chat threads and a notebook, and it is hard to see what is still outstanding.",
+      "Client requests arrive in different inboxes and approvals are followed up manually.",
     after:
-      "A simple order dashboard showing what is new, in progress and delivered, for you and your staff.",
+      "A request and approval workflow gives each item an owner, current status and clear next step.",
   },
   {
-    label: "REPAIRS, CLEANING & HOME SERVICES",
+    label: "F&B AND RETAIL",
     before:
-      "Job requests come in by text and calls while you are working, and some are forgotten or never followed up.",
+      "Orders are copied from chats into a notebook or spreadsheet, making outstanding work hard to track.",
     after:
-      "A simple request form with a tracked list, so every job is logged, confirmed and followed up.",
+      "A simple order view keeps new, active and completed requests together for the team.",
+  },
+  {
+    label: "EDUCATION, TRAINING AND CLINICS",
+    before:
+      "Bookings and registrations are managed across separate forms, messages and spreadsheets.",
+    after:
+      "A booking or registration workflow brings requests and follow-up into a shared process.",
+  },
+  {
+    label: "CONSTRUCTION, TRADES AND LIGHT MANUFACTURING",
+    before:
+      "Job, stock or maintenance information is re-entered between tools and hand-offs are easy to miss.",
+    after:
+      "A right-sized internal tracker clarifies ownership, current status and the information needed for the next step.",
   },
 ];
 

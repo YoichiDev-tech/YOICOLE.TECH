@@ -1,13 +1,13 @@
 import { useEffect, useRef, useState } from "react";
 import {
   DEMO_STEP,
-  bookingDemoSteps,
-  demoBookings,
   demoBusiness,
-  demoMessages,
-} from "../../data/bookingDemoSteps";
+  demoJobs,
+  demoRequest,
+  serviceRequestSteps,
+} from "../../data/serviceRequestDemoData";
 
-const LAST_STEP = bookingDemoSteps.length - 1;
+const LAST_STEP = serviceRequestSteps.length - 1;
 
 function usePrefersReducedMotion() {
   const [reduced, setReduced] = useState(
@@ -24,28 +24,20 @@ function usePrefersReducedMotion() {
   return reduced;
 }
 
-function statusForNewBooking(step) {
-  if (step >= DEMO_STEP.REMINDER) return "Reminder sent";
-  if (step >= DEMO_STEP.DEPOSIT) return "Deposit paid";
-  if (step >= DEMO_STEP.CONFIRMED) return "Confirmed";
-  return "New request";
-}
-
-function BookingDemo() {
+function ServiceRequestDemo() {
   const rootRef = useRef(null);
   const reducedMotion = usePrefersReducedMotion();
-  const [step, setStep] = useState(0);
-  // Whether the first message has arrived in the current loop
-  const [arrived, setArrived] = useState(false);
+  const [step, setStep] = useState(DEMO_STEP.REQUEST_RECEIVED);
+  const [requestArrived, setRequestArrived] = useState(false);
   const [inView, setInView] = useState(false);
   const [pageVisible, setPageVisible] = useState(
     () => document.visibilityState === "visible"
   );
 
-  // Pause when the demo is off-screen
   useEffect(() => {
     const node = rootRef.current;
     if (!node) return undefined;
+
     const observer = new IntersectionObserver(
       ([entry]) => setInView(entry.isIntersecting),
       { threshold: 0.25 }
@@ -54,7 +46,6 @@ function BookingDemo() {
     return () => observer.disconnect();
   }, []);
 
-  // Pause when the browser tab is hidden
   useEffect(() => {
     const onVisibility = () =>
       setPageVisible(document.visibilityState === "visible");
@@ -64,119 +55,125 @@ function BookingDemo() {
 
   const running = inView && pageVisible && !reducedMotion;
 
-  // Advance one step at a time; loop back to the start after the last step
   useEffect(() => {
     if (!running) return undefined;
+
     const timer = setTimeout(() => {
       if (step >= LAST_STEP) {
-        setArrived(false);
-        setStep(0);
+        setRequestArrived(false);
+        setStep(DEMO_STEP.REQUEST_RECEIVED);
       } else {
-        setStep(step + 1);
+        setStep((current) => current + 1);
       }
-    }, bookingDemoSteps[step].duration);
+    }, serviceRequestSteps[step].duration);
+
     return () => clearTimeout(timer);
   }, [running, step]);
 
-  // At the start of each loop, let the first message arrive after a short pause
   useEffect(() => {
-    if (!running || step !== 0 || arrived) return undefined;
-    const timer = setTimeout(() => setArrived(true), 450);
-    return () => clearTimeout(timer);
-  }, [running, step, arrived]);
+    if (!running || step !== DEMO_STEP.REQUEST_RECEIVED || requestArrived) {
+      return undefined;
+    }
 
-  // With reduced motion, show the finished state without animating
+    const timer = setTimeout(() => setRequestArrived(true), 450);
+    return () => clearTimeout(timer);
+  }, [running, step, requestArrived]);
+
   const shown = reducedMotion ? LAST_STEP : step;
   const reached = (id) => shown >= id;
-  const messageArrived = reducedMotion || shown > 0 || arrived;
-
-  const confirmedCount = demoBookings.filter(
-    (booking) => !booking.isNew || reached(DEMO_STEP.CONFIRMED)
+  const requestIsVisible = reducedMotion || shown > DEMO_STEP.REQUEST_RECEIVED || requestArrived;
+  const activityIsVisible = shown > DEMO_STEP.REQUEST_RECEIVED;
+  const jobsTracked = demoJobs.filter(
+    (job) => !job.isNew || reached(DEMO_STEP.REQUEST_LOGGED)
   ).length;
 
   return (
-    <figure className="yc-demo" ref={rootRef}>
+    <figure
+      className={`yc-demo ${reducedMotion ? "yc-demo--reduced-motion" : ""}`}
+      ref={rootRef}
+    >
       <p className="yc-sr-only">
-        Demo with example data: a customer asks for a booking on WhatsApp.
-        The request is added to the salon’s bookings, confirmed, the
-        deposit is paid and a reminder is sent automatically, so nothing
-        gets lost.
+        Illustrative workflow with fictional example data. A customer submits a
+        maintenance request to Northstar Services. The request is logged,
+        assigned to Daniel Tan, marked in progress and completed, then the
+        customer is notified. No live system or notification integration is
+        connected.
       </p>
 
       <div className="yc-demo-panel" aria-hidden="true">
         <div className="yc-panel-top">
           <span className="yc-panel-indicator" />
-          <span>BOOKING DEMO</span>
-          <span className="yc-panel-index">EXAMPLE DATA</span>
+          <span>SERVICE REQUEST DEMO</span>
+          <span className="yc-panel-index">FICTIONAL EXAMPLE DATA</span>
         </div>
 
         <div className="yc-demo-body">
-          {/* Messages column */}
-          <div className="yc-demo-messages">
-            <span className="yc-demo-label">Messages</span>
+          <div className="yc-demo-activity">
+            <span className="yc-demo-label">Request and activity</span>
 
             <div
               className={`yc-demo-bubble yc-demo-bubble--in ${
-                messageArrived ? "is-visible" : ""
+                requestIsVisible ? "is-visible" : ""
               }`}
             >
               <span className="yc-demo-source">
-                {demoMessages.incoming.source} · {demoMessages.incoming.from}
+                Customer request · {demoRequest.reference}
               </span>
-              {demoMessages.incoming.text}
+              <p className="yc-demo-request-customer">
+                {demoRequest.customer} · {demoRequest.location}
+              </p>
+              <strong className="yc-demo-request-type">{demoRequest.type}</strong>
+              <p className="yc-demo-request-description">
+                {demoRequest.description}
+              </p>
             </div>
 
             <div
               className={`yc-demo-bubble yc-demo-bubble--out ${
-                reached(DEMO_STEP.CONFIRMED) ? "is-visible" : ""
+                activityIsVisible ? "is-visible" : ""
               }`}
             >
-              <span className="yc-demo-source">Automatic reply</span>
-              {demoMessages.reply}
-            </div>
-
-            <div
-              className={`yc-demo-bubble yc-demo-bubble--out ${
-                reached(DEMO_STEP.REMINDER) ? "is-visible" : ""
-              }`}
-            >
-              <span className="yc-demo-source">Automatic reminder</span>
-              {demoMessages.reminder}
+              <span className="yc-demo-source">Workflow update</span>
+              {serviceRequestSteps[shown].activity}
             </div>
           </div>
 
-          {/* Dashboard column */}
           <div className="yc-demo-dashboard">
             <div className="yc-demo-dashboard-top">
               <div>
                 <span className="yc-demo-label">{demoBusiness.name}</span>
-                <strong>{demoBusiness.day}</strong>
+                <strong>{demoBusiness.subtitle}</strong>
               </div>
               <span className="yc-demo-count">
-                {confirmedCount} booked · 0 missed
+                {jobsTracked} jobs tracked
               </span>
             </div>
 
-            <ul className="yc-demo-bookings">
-              {demoBookings.map((booking) => {
-                const status = booking.isNew
-                  ? statusForNewBooking(shown)
-                  : booking.status;
-                const isVisible = !booking.isNew || reached(DEMO_STEP.ADDED);
+            <ul className="yc-demo-jobs">
+              {demoJobs.map((job) => {
+                const status = job.isNew
+                  ? serviceRequestSteps[shown].jobStatus
+                  : job.status;
+                const isVisible =
+                  !job.isNew || reached(DEMO_STEP.REQUEST_LOGGED);
+                const assignee = job.isNew
+                  ? serviceRequestSteps[shown].assignee
+                  : job.assignee;
                 const isHighlighted =
-                  booking.isNew && reached(DEMO_STEP.ADDED) && shown < LAST_STEP;
+                  job.isNew && shown < DEMO_STEP.CUSTOMER_UPDATED;
 
                 return (
                   <li
-                    key={booking.time}
-                    className={`yc-demo-booking ${isVisible ? "is-visible" : ""} ${
-                      isHighlighted ? "is-highlighted" : ""
+                    key={job.reference}
+                    className={`yc-demo-job ${isVisible ? "is-visible" : ""} ${
+                      isHighlighted && isVisible ? "is-highlighted" : ""
                     }`}
+                    aria-hidden={!isVisible}
                   >
-                    <span className="yc-demo-time">{booking.time}</span>
-                    <span className="yc-demo-client">
-                      <strong>{booking.client}</strong>
-                      {booking.service}
+                    <span className="yc-demo-ref">{job.reference}</span>
+                    <span className="yc-demo-job-details">
+                      <strong>{job.isNew ? demoRequest.type : job.type}</strong>
+                      <span>{assignee}</span>
                     </span>
                     <span
                       className={`yc-demo-status yc-demo-status--${status
@@ -195,7 +192,7 @@ function BookingDemo() {
 
       <figcaption>
         <ol className="yc-demo-steps">
-          {bookingDemoSteps.map((item) => (
+          {serviceRequestSteps.map((item) => (
             <li
               key={item.id}
               className={item.id === shown ? "is-current" : ""}
@@ -207,11 +204,12 @@ function BookingDemo() {
           ))}
         </ol>
         <span className="yc-demo-note">
-          Demo with example data. Not a real business.
+          Illustrative demonstration using fictional example data. No live
+          system or notification integration.
         </span>
       </figcaption>
     </figure>
   );
 }
 
-export default BookingDemo;
+export default ServiceRequestDemo;

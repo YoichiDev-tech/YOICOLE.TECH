@@ -1,42 +1,57 @@
-﻿import InfoPage from "../components/common/InfoPage";
+import InfoPage from "../components/common/InfoPage";
 
 function Privacy() {
   return (
     <InfoPage
       eyebrow="PRIVACY"
-      title="Privacy information"
-      intro="What this website stores and what happens when you contact YOICOLE.TECH."
+      title="Privacy and cookies"
+      intro="How this website handles browser storage and enquiries."
     >
       <section className="yc-info-card">
         <h2>Information handled by this website</h2>
         <p>
-          This site has no account system or contact form. It stores your
-          selected light or dark theme in your browser’s local storage under
-          the key <code>yc-theme</code>. That preference stays in your browser
-          and is used to restore your theme on your next visit.
+          This website does not have accounts or an online contact form. It
+          does not use analytics or advertising trackers.
         </p>
-        <h2>When you email</h2>
+
+        <h2>Cookies and local storage</h2>
         <p>
-          The contact links open your email application. If you send a message,
-          YOICOLE.TECH receives the information you choose to include so it can
-          respond and discuss your enquiry. Your email provider also handles
-          the message under its own privacy terms. Do not include sensitive
-          information that is not needed for the enquiry.
+          This website does not set cookies. It saves your light or dark theme
+          choice in your browser’s local storage under the key{" "}
+          <code>yc-theme</code>, so the same theme can be restored on a later
+          visit. This preference stays in your browser and is not sent to
+          YOICOLE.TECH. You can remove it by clearing this website’s stored
+          browser data or changing your browser settings.
         </p>
-        <h2>Retention and sharing</h2>
+
+        <h2>When you contact the studio</h2>
         <p>
-          Enquiry messages are kept for as long as needed to respond, manage a
-          potential or active business relationship, and meet applicable legal
-          obligations. They are not sold. Information may be disclosed where
-          required by law or needed to establish, exercise or defend legal
-          claims.
+          Email links open your email application; the website does not send the
+          message. If you choose to email, the studio receives the details you
+          include to respond, assess your enquiry and discuss a possible
+          business relationship. Your email provider handles the message under
+          its own terms. If a WhatsApp link is enabled, WhatsApp handles that
+          communication under its own terms and privacy information. Please do
+          not send sensitive information that is not needed for your enquiry.
         </p>
-        <h2>Your privacy requests</h2>
+
+        <h2>Use, sharing and retention</h2>
         <p>
-          To ask about a message you sent or make a privacy request, email{" "}
-          <a href="mailto:hello@yoicole.tech">hello@yoicole.tech</a>. Rights and
-          response requirements depend on the law that applies to the
-          processing.
+          Enquiry information is used to respond and, where relevant, manage a
+          proposed or active project. It is not sold. It may be shared with a
+          service provider where needed to handle the communication or operate
+          the business, or where disclosure is required by law. Information is
+          kept only for as long as needed for the enquiry or business
+          relationship and applicable legal obligations, then deleted or
+          de-identified where appropriate.
+        </p>
+
+        <h2>Privacy requests</h2>
+        <p>
+          You can ask about personal information you have sent, request access
+          or correction, or raise a privacy concern by emailing{" "}
+          <a href="mailto:hello@yoicole.tech">hello@yoicole.tech</a>. Requests
+          are handled in accordance with applicable privacy requirements.
         </p>
       </section>
     </InfoPage>

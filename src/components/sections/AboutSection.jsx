@@ -42,16 +42,19 @@ function AboutSection() {
             </p>
 
             <p>
-              YOICOLE.TECH is an independent software studio working
-              remotely with small and growing businesses in Nigeria and
-              the United Kingdom.
+              YOICOLE.TECH is an independent remote software studio focused on
+              Singapore-based SMBs, typically with around 10 to 150 people,
+              and solo operators based in Singapore. Relevant business
+              contexts include logistics, professional services, F&amp;B and
+              retail, education and training,
+              construction and trades, clinics, and light manufacturing.
             </p>
 
             <p>
-              The approach is straightforward: understand how your business
-              works today, agree a realistic scope and build something
-              useful, maintainable and right-sized for the problem. You
-              deal directly with the person building your software.
+              Work is remote and direct. We document the scope, communicate
+              progress and hand over software designed to be maintainable. The
+              goal is to solve an operational problem without asking you to
+              hire and retain an in-house development team for every need.
             </p>
 
             <p>

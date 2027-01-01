@@ -22,6 +22,11 @@ function Pricing() {
           </ul>
         </section>
       </div>
+      <section className="yc-info-card yc-discovery-card" id="discovery">
+        <h2>{pricingData.discovery.title}</h2>
+        <p>{pricingData.discovery.description}</p>
+        <p>{pricingData.discovery.terms}</p>
+      </section>
       <p className="yc-info-cta">
         Have a project in mind? <a href="/contact">Tell us what you need</a> and we can discuss the next step.
       </p>

@@ -1,25 +1,44 @@
-// The core offer: one problem (customer requests lost in messages) and the
-// website that leads customers to the fix. Keep this list short on purpose.
 const services = [
   {
     number: "01",
     label: "CORE SERVICE",
-    title: "Booking and order tools",
+    title: "Custom internal tools and web applications",
     description:
-      "Stop losing customers in calls, DMs and chat threads. Customers book or order online, you get every request in one place, with confirmations, reminders and deposits where needed.",
-    features: ["Online booking", "Order tracking", "Reminders & deposits"],
+      "Purpose-built tools for day-to-day operations, from dashboards and request or approval workflows to client portals, inventory trackers, booking systems and job management.",
+    features: ["Dashboards", "Workflows", "Portals", "Operations tools"],
   },
   {
     number: "02",
-    label: "SUPPORTING SERVICE",
-    title: "A website that leads to it",
+    label: "WORKFLOW IMPROVEMENT",
+    title: "Lightweight automation",
     description:
-      "A clear, fast, mobile-first website that explains what you do and sends visitors straight to booking, ordering or contacting you.",
-    features: ["Business website", "Landing page", "Mobile-first design"],
+      "Reduce repetitive data entry, status chasing and inefficient hand-offs. First understand the current process, including exceptions, before deciding what should be automated.",
+    features: ["Less re-entry", "Clearer hand-offs", "Status tracking"],
+  },
+  {
+    number: "03",
+    label: "EXISTING SYSTEMS",
+    title: "Website and platform enhancements",
+    description:
+      "Add missing functionality or improve an existing user journey where it makes sense. A full rebuild is not the default recommendation.",
+    features: ["New functionality", "Better workflows", "Targeted updates"],
+  },
+  {
+    number: "04",
+    label: "CONNECT YOUR TOOLS",
+    title: "Integrations",
+    description:
+      "Connect existing accounting, CRM, e-commerce, WhatsApp, payment, Excel or Google Sheets workflows after checking access, API support and failure handling.",
+    features: ["Accounting and CRM", "Payments and commerce", "Sheets and messaging"],
+  },
+  {
+    number: "05",
+    label: "START WITH CLARITY",
+    title: "Discovery and technical review",
+    description:
+      "Review the business problem, current process and existing systems, then identify the simplest workable approach, risks and a realistic next scope.",
+    features: ["Process review", "Technical options", "Written next steps"],
   },
 ];
-
-export const alsoAvailable =
-  "Need something else, like a small internal tool or connecting two systems? Ask. If it fits, we’ll scope it separately.";
 
 export default services;

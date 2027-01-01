@@ -2,7 +2,7 @@ import Container from "../common/Containers";
 import SectionHeading from "../common/SectionHeading";
 import Button from "../common/Button";
 import exampleProblems from "../../data/exampleProblems";
-import BookingDemo from "./BookingDemo";
+import ServiceRequestDemo from "./ServiceRequestDemo";
 
 function WorkSection() {
   return (
@@ -10,11 +10,11 @@ function WorkSection() {
       <Container>
         <SectionHeading
           eyebrow="EXAMPLES"
-          title="Typical problems we help solve."
-          description="These are common situations in small businesses, not client case studies. Real project results will be published here, with permission, once our founding partner pilots are complete."
+          title="Examples of operational problems worth solving."
+          description="These are illustrative situations, not client case studies. They show the kinds of manual work, scattered information and hand-offs a right-sized tool may help improve."
         />
 
-        <BookingDemo />
+        <ServiceRequestDemo />
 
         <div className="yc-examples-grid">
           {exampleProblems.map((example) => (

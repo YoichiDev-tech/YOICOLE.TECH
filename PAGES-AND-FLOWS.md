@@ -1,60 +1,38 @@
 # Pages and User Flows
 
-## First-release pages
+## Home
 
-### Home
+The home page presents the Singapore-first positioning, five services in priority order, illustrative business problems, a service request and job-tracking demo labelled as fictional example data, the Founding Partners programme, process, about information and contact actions.
 
-Purpose: communicate the studio's focus and direct visitors towards services, work or an enquiry.
+## Other pages
 
-Suggested sections:
-1. Hero: independent software development studio and concise value statement.
-2. Problem-led introduction: software should solve a real business problem.
-3. Service areas.
-4. Selected work.
-5. How engagements work.
-6. Contact call to action.
-
-### Services
-
-Purpose: explain the types of business problems and software work the studio can help with. Distinguish current capabilities from work that requires assessment.
-
-### Work
-
-Purpose: show genuine evidence. Each entry must state whether it is a client project, personal project, prototype or learning project. Do not imply commercial deployment or client results where none exist.
-
-### Process
-
-Purpose: show the steps from discovery to delivery, including scope, approval, implementation, review and handover.
-
-### Pricing
-
-Purpose: explain how projects are estimated, what affects price and why discovery may be needed. Do not show invented fixed prices or imply that every project has the same cost.
-
-### About
-
-Purpose: introduce the independent studio and its working principles. Keep the writing direct and factual.
-
-### Contact
-
-Purpose: make it easy to describe a business problem and request a conversation. Collect only information needed to respond.
+- **Contact:** email and configured WhatsApp contact, Founding Partner application and discovery review path.
+- **Pricing:** estimate approach and separate paid, low-cost discovery review.
+- **FAQ:** target clients, services, remote delivery, pricing and pilot terms.
+- **Developers:** technical collaboration information.
+- **Terms, Privacy and Regulation Information:** legal and service information pages.
 
 ## Primary visitor flow
 
-Home → Services / Work → Process / Pricing → Contact.
+Home -> Services / Examples / Process -> Contact.
 
-## Enquiry flow
+For visitors who need to define the problem first:
 
-Visitor opens Contact → provides a short description and contact method → receives clear submission feedback → enquiry is reviewed manually → discovery conversation is arranged if relevant.
+Home or Services -> Pricing / Discovery review -> Contact.
 
-If the first release uses a mail link rather than a form, state that clearly and test the address. If a form is introduced, document its provider, data handling, spam protection and failure behaviour.
+## Founding Partner application flow
 
-## Navigation
+Visitor reviews the Singapore-focused programme -> opens the structured email application -> application is reviewed for fit and feasibility -> if selected, scope and feedback expectations are agreed in writing -> pilot work starts. Applying does not guarantee acceptance. Participant publicity remains optional and requires separate permission.
 
-Keep the primary navigation short: Services, Work, Process, About, Contact. Pricing may be a navigation item or a clear section linked from Services, depending on the final layout.
+## Contact flow
+
+The site opens the visitor's email application (and WhatsApp when configured). It does not collect enquiries through a website form or backend.
 
 ## Content rules
 
-- No fake client logos, metrics, testimonials or case studies.
-- Avoid vague claims such as “revolutionary”, “cutting-edge” or “transforming every business”.
-- Prefer clear descriptions of problems, work and outcomes.
-- Do not advertise a service as available if delivery capability has not been assessed.
+- Keep the positioning, examples and programme eligibility focused on Singapore.
+- Lead with the business problem and likely outcome.
+- Do not imply that examples are client projects or achieved results.
+- Do not publish client names, logos or testimonials without permission.
+- Do not claim unsupported AI or specialist capabilities.
+- Keep scope, support and commercial promises bounded and written.

@@ -2,7 +2,7 @@
 
 ## Home
 
-The home page presents the Singapore-first positioning, five services in priority order, illustrative business problems, a service request and job-tracking demo labelled as fictional example data, the Founding Partners programme, process, about information and contact actions.
+The home page presents current Singapore-focused positioning, five services in priority order, illustrative business problems, a service request and job-tracking demo labelled as fictional example data, the Founding Partners programme, process, about information and contact actions. The primary target market is awaiting owner confirmation; reconcile all geographic copy after that decision and before launch.
 
 ## Other pages
 
@@ -26,11 +26,11 @@ Visitor reviews the Singapore-focused programme -> opens the structured email ap
 
 ## Contact flow
 
-The site opens the visitor's email application (and WhatsApp when configured). It does not collect enquiries through a website form or backend.
+The project and programme actions open pre-addressed `mailto:` links in the visitor's email application. WhatsApp is hidden unless configured. There is no website form, submission confirmation, delivery tracking or central enquiry record; mail delivery and follow-up depend on the visitor's email client and the recipient inbox. Future handling requirements are recorded in `ARCHITECTURE.md`.
 
 ## Content rules
 
-- Keep the positioning, examples and programme eligibility focused on Singapore.
+- Keep geographic positioning and programme eligibility aligned with the market confirmed by the owner.
 - Lead with the business problem and likely outcome.
 - Do not imply that examples are client projects or achieved results.
 - Do not publish client names, logos or testimonials without permission.

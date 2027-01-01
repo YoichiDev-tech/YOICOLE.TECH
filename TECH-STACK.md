@@ -12,12 +12,12 @@ This document records the working technology direction for YOICOLE.TECH. It is n
 | Frontend | React | Use for the interactive platform UI |
 | Build tooling | Vite | Development and production builds |
 | Markup | HTML | Platform structure |
-| Styling | CSS + Bootstrap | Bootstrap utilities/components where useful; custom CSS for the brand |
+| Styling | Bootstrap 5 + custom CSS | Bootstrap CSS baseline and utilities, themed through project tokens; custom brand styles remain in `src/styles/globals.css` |
 | UI tokens | CSS custom properties | Single source for visual values |
-| Routing | React Router | Add if multi-page client-side routing is needed |
-| Backend | Node.js + Express | Use when server-side behaviour is required |
-| API style | HTTP / REST | Use clear resource-oriented endpoints where suitable |
-| Database | Supabase / PostgreSQL | Use when persistent relational data is needed |
+| Routing | Small pathname map in React | Current static pages use `src/App.jsx`; native links and a Vercel rewrite support navigation, direct visits and refreshes |
+| Backend | None in the platform | Assess a server or managed service only for a defined requirement; no backend framework is selected for this site |
+| API style | Project-dependent | Select a suitable interface only when a defined backend requirement exists |
+| Database | Project-dependent | Assess storage only when persistent records are required; no database is used by this platform |
 | Version control | Git + GitHub | Source history and collaboration |
 | Frontend deployment | Vercel initially | Default deployment for the first platform release |
 | Alternative platform | Cloudflare Pages / Workers | Evaluate for static hosting, edge/server functions, DNS and project fit |
@@ -32,7 +32,15 @@ Use these labels in project documentation:
 - **Planned:** selected as a direction but not yet implemented.
 - **Project-dependent:** only introduced when a specific requirement justifies it.
 
-React is part of the selected platform stack. Node.js and Express are the backend direction. Supabase/PostgreSQL is the preferred database direction when a database is actually needed.
+React, Vite, JavaScript, Bootstrap 5 CSS and custom CSS are in use in this platform. Bootstrap's stylesheet is imported before the project token and brand styles in `src/main.jsx`; the token stylesheet maps the Bootstrap body, primary, border and link values to the site palette. React Router is not a dependency. Node.js/Express and Supabase/PostgreSQL are options to assess for future, data-backed work, not decisions to implement in this platform.
+
+## Current platform implementation
+
+- Runtime dependencies: React and React DOM.
+- Build and development: Vite with the React plugin.
+- CSS: Bootstrap 5 stylesheet, project styles and CSS custom properties. No Bootstrap JavaScript is loaded because the current navigation and interactions are implemented in React.
+- Pages: `src/App.jsx` selects a page from `window.location.pathname`. The current page set is small and mostly static, so the map is sufficient. Reconsider a routing library if nested layouts, route parameters, in-app transitions or route-level loading become real requirements.
+- Contact: `mailto:` links open the visitor's email application. WhatsApp is hidden unless a number is configured. The site does not receive, validate or persist enquiries.
 
 ## Project selection rules
 

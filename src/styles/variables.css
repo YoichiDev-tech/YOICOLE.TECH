@@ -56,6 +56,31 @@
   /* Motion */
   --yc-transition-fast: 150ms ease;
   --yc-transition-standard: 200ms ease;
+
+  /* Bootstrap theme values mapped to the YOICOLE.TECH design tokens */
+  --bs-body-color: var(--yc-color-ink);
+  --bs-body-bg: var(--yc-color-paper);
+  --bs-body-font-family: var(--yc-font-sans);
+  --bs-body-font-size: var(--yc-text-body);
+  --bs-body-line-height: 1.65;
+  --bs-primary: var(--yc-color-accent);
+  --bs-primary-rgb: 184, 227, 90;
+  --bs-border-color: var(--yc-color-line);
+  --bs-link-color: var(--yc-color-ink);
+  --bs-link-hover-color: var(--yc-color-muted);
+}
+
+.btn-primary {
+  --bs-btn-color: var(--yc-color-accent-ink);
+  --bs-btn-bg: var(--yc-color-accent);
+  --bs-btn-border-color: var(--yc-color-accent);
+  --bs-btn-hover-color: var(--yc-color-accent-ink);
+  --bs-btn-hover-bg: var(--yc-color-accent);
+  --bs-btn-hover-border-color: var(--yc-color-accent);
+  --bs-btn-active-color: var(--yc-color-accent-ink);
+  --bs-btn-active-bg: var(--yc-color-accent);
+  --bs-btn-active-border-color: var(--yc-color-accent);
+  --bs-btn-focus-shadow-rgb: var(--bs-primary-rgb);
 }
 
 :root[data-theme="dark"] {

@@ -7,7 +7,7 @@ Design the smallest viewport first, then expand the layout when the content need
 ## Baseline
 
 - Start at 320px viewport width.
-- Use Bootstrap breakpoints: 576px, 768px, 992px, 1200px and 1400px.
+- Use Bootstrap's 576px, 768px, 992px, 1200px and 1400px breakpoints where appropriate. Existing component-specific breakpoints may differ when needed.
 - Avoid fixed widths for main content.
 - Use fluid images with intrinsic aspect ratios.
 - Prevent horizontal page overflow.
@@ -53,4 +53,4 @@ Check:
 - Keyboard navigation and visible focus.
 - Reduced-motion preference.
 
-A page is not responsive merely because Bootstrap classes are present. Verify the actual rendered result.
+Verify the actual rendered result at the listed viewport sizes. Bootstrap is available for responsive utilities, while existing custom layouts continue to use project-specific CSS.

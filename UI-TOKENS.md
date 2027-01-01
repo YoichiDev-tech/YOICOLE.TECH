@@ -63,12 +63,14 @@ Prefer consistent section spacing over arbitrary per-element margins.
 
 ## Breakpoints
 
-Use Bootstrap breakpoints as the base:
+Use Bootstrap's default breakpoints where they suit the content:
 - `sm`: 576px
 - `md`: 768px
 - `lg`: 992px
 - `xl`: 1200px
 - `xxl`: 1400px
+
+Existing component-specific breakpoints may differ when the layout needs it.
 
 Design mobile-first; breakpoints should be introduced when content or layout needs them, not applied mechanically.
 
@@ -80,4 +82,4 @@ Design mobile-first; breakpoints should be introduced when content or layout nee
 
 ## Implementation rule
 
-Define these values once in a global token stylesheet. Components should consume tokens rather than hard-code repeated colours, spacing or radii. Bootstrap variables may be overridden to align with the tokens.
+Define shared design values once in `src/styles/variables.css`. Components should consume tokens rather than hard-code repeated colours, spacing or radii. The same file maps Bootstrap body, primary, border and link variables to the brand tokens so framework utilities follow the existing palette.

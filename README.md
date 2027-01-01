@@ -1,6 +1,6 @@
 # YOICOLE.TECH
 
-Independent remote software studio focused on practical business problems in Singapore.
+Independent remote software studio focused on practical business problems. The public site's primary target market is awaiting owner confirmation before launch; current website copy is Singapore-focused.
 
 YOICOLE.TECH works with Singapore-based SMBs and solo operators to build full-stack tools, improve workflows and connect existing systems. Start with the way the work happens today, then agree a written scope for a maintainable solution.
 
@@ -22,7 +22,9 @@ Vite prints the local address in the terminal.
 - `/developers` — technical collaboration information
 - `/terms-of-use`, `/privacy`, `/regulation-information` — terms, privacy and cookie information, and business and service information
 
-The pages are selected by pathname in `src/App.jsx`. `vercel.json` sends page requests to the app so direct visits and refreshes work on Vercel.
+The pages are selected by a pathname map in `src/App.jsx`. Native links perform full page navigations, and `vercel.json` rewrites requests to the app so direct visits and refreshes work on Vercel. This is sufficient for the current small set of static pages; React Router is not installed.
+
+The project uses React, Vite, JavaScript, Bootstrap 5 CSS and custom CSS with CSS custom properties. Bootstrap's stylesheet loads before the project tokens and brand styles. Bootstrap JavaScript is not loaded because the current interactions are implemented in React.
 
 ## Services
 
@@ -42,7 +44,7 @@ The programme has three places for Singapore-based SMBs and solo operators. Each
 
 ## Contact and theme
 
-Contact actions open email and, once configured, WhatsApp. The site does not use a contact form or backend. Contact details and optional founder information are held in `src/data/siteConfig.js`.
+Contact actions open the visitor's email application through `mailto:` links; WhatsApp is hidden unless a number is configured. The site does not receive or track enquiries, and cannot confirm email delivery. Contact details and optional founder information are held in `src/data/siteConfig.js`. See `ARCHITECTURE.md` for future enquiry-handling requirements and data decisions.
 
 The header theme control saves the selected theme in browser local storage under `yc-theme`.
 
